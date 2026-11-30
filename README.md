@@ -251,4 +251,3 @@ No project-specific license has been specified yet.
 ---
 
 **ReBuy — Give pre-loved products a second life.**
-
