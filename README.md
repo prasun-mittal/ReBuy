@@ -1,5 +1,5 @@
 
-# ReBuy — Pre-Loved Product Marketplace
+# ReBuy — PRE-OWNED PRODUCT BUYING AND SELLING PLATFORM
 
 ReBuy is a full-stack web application that allows users to explore and list pre-loved products. It helps people buy and sell used products and give them a second life.
 
